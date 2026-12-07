@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.kaibur02.omarchy-active-window-logo",
   "name": "Active Window Logo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "kaibur02",
   "license": "MIT",
   "description": "Shows the focused window's app icon and title in the bar, with a clickable icon to activate it.",

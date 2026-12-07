@@ -17,6 +17,7 @@ raw window title. This plugin is a small, drop-in upgrade over it:
 
 |                              | Built-in `omarchy.active-window` | Active Window Logo |
 | ---------------------------- | -------------------------------- | ------------------ |
+| Shows only on the focused window’s monitor | – | ✅ |
 | App icon                     | –                                | ✅                 |
 | App name from `.desktop`     | –                                | ✅                 |
 | Collapses redundant titles   | –                                | ✅                 |
@@ -38,8 +39,8 @@ instead of guessing from the title alone.
   `DesktopEntries`, with a generic icon fallback so it never renders broken.
 - Elides long titles and **collapses duplicates** — if the title already
   matches the app name, it shows the name only.
-- Hides itself when nothing is focused and in vertical bars, so it never
-  leaves an empty gap.
+- Shows only on the monitor that owns the focused window. Hides when
+  nothing is focused or the bar is vertical.
 - Fully theme-reactive: every colour, font, and spacing value comes from
   Omarchy's `Color` / `Style` singletons, so theme switches restyle it live.
 
